@@ -133,7 +133,7 @@ const errors = {
 };
 
 // Your WhatsApp number with country code (without + or spaces)
-const whatsappNumber = "9665XXXXXXXX";
+const whatsappNumber = "966573119500";
 
 // Saudi mobile validation
 function isValidSaudiPhone(phone) {
