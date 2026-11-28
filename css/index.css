@@ -28,16 +28,22 @@ a {
   text-decoration: none;
 }
 
-/* NAVBAR */
 .site-header {
   position: absolute;
-  z-index: 10;
+  z-index: 1000;
   top: 0;
   right: 0;
   left: 0;
   color: var(--white);
   border-bottom: 1px solid #f6f3ee18;
   padding-top: 15px;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.site-header.is-scrolled {
+  position: fixed;
+  background: var(--navy, #102b46);
+  box-shadow: 0 4px 18px #00000018;
 }
 
 .navbar {
@@ -49,7 +55,6 @@ a {
   justify-content: space-between;
   gap: 24px;
 }
-
 .brand {
   display: inline-flex;
   align-items: center;
