@@ -279,3 +279,11 @@ ${message}
 });
   document.getElementById("footer-year").textContent =
     new Date().getFullYear();
+     const header = document.querySelector(".site-header");
+
+  function toggleStickyHeader() {
+    header.classList.toggle("is-scrolled", window.scrollY > 50);
+  }
+
+  window.addEventListener("scroll", toggleStickyHeader, { passive: true });
+  toggleStickyHeader();
